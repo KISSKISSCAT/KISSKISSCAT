@@ -7,9 +7,9 @@
 
 <div align="center"> <img src="https://metrics.lecoq.io/KISSKISSCAT?template=classic&config.timezone=Asia%2FShanghai"> </div>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=KISSKISSCAT&theme=dracula)](ARKFUTURE.GITHUB.IO)
+<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=KISSKISSCAT&theme=dracula"> </div>
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=KISSKISSCAT)](ARKFUTURE.GITHUB.IO)
+<div align="center"> <img src="https://streak-stats.demolab.com/?user=KISSKISSCAT"> </div>
 
 
 <p align="center">
