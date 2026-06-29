@@ -7,9 +7,9 @@
 
 <div align="center"> <img src="https://metrics.lecoq.io/KISSKISSCAT?template=classic&config.timezone=Asia%2FShanghai"> </div>
 
-<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=KISSKISSCAT&theme=dracula"> </div>
-
 <div align="center"> <img src="https://streak-stats.demolab.com/?user=KISSKISSCAT"> </div>
+
+<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=KISSKISSCAT&theme=dracula"> </div>
 
 
 <p align="center">
